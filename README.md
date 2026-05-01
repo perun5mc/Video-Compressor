@@ -5,4 +5,4 @@ Do działania niezbędne są pliki:
 Można je pobrać ze strony www.ffmpeg.org
 
 Aby uruchomić:
-py mainwindow.py
+>py mainwindow.py
